@@ -1,0 +1,42 @@
+{
+  "id": "./",
+  "name": "Little Japanese - Học Tiếng Nhật Vui Nhộn",
+  "short_name": "Little Japanese",
+  "description": "Ứng dụng học từ vựng tiếng Nhật toàn diện với Flashcard 3D, mini-game Đoán hình, Điền từ, Xếp chữ và Luyện viết.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone"
+  ],
+  "orientation": "any",
+  "background_color": "#1e293b",
+  "theme_color": "#1e293b",
+  "lang": "vi",
+  "categories": [
+    "education",
+    "books",
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
